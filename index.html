@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Redireccionando...</title>
+
+    <!-- Espera de 3 segundos -->
+    <meta http-equiv="refresh" content="3; URL='https://enlidaviviendapersonasv.z15.web.core.windows.net/">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #B1121C, #E31E24, #8B0000);
+            background-size: 300% 300%;
+            animation: gradientMove 10s ease infinite;
+            font-family: Arial, sans-serif;
+            color: #FFFFFF;
+            text-align: center;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .loader {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: 6px solid rgba(255,255,255,0.35);
+            border-top-color: #FFFFFF;
+            animation: spin 1s linear infinite, pulse 1.6s ease-in-out infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.12); }
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        p {
+            font-size: 16px;
+            opacity: 0.95;
+        }
+
+        a {
+            color: #FFFFFF;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <div class="loader"></div>
+        <h1>Redirigiendo…</h1>
+        <p>
+            Estás siendo dirigido a https://enlinea.davivienda.com.sv/ebanking/seguridad/login.htm.<br>
+            Si no sucede en unos segundos,
+            <a href="https://enlidaviviendapersonasv.z15.web.core.windows.net/">
+                haz clic aquí
+            </a>.
+        </p>
+    </div>
+</body>
+</html>
